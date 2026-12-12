@@ -1,0 +1,9 @@
+{
+  "id": "s800",
+  "name": "s800 · 10 局自博弈",
+  "description": "603k；KataGo 预训练 → KL 自博弈 10 局 × 800 模拟；当前默认",
+  "weights": "runs/katago_rl/large-kl02-s800/weights.pt",
+  "simulations": 600,
+  "use_guard": true,
+  "use_vcf": true
+}

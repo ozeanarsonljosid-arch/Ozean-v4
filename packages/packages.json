@@ -1,0 +1,13 @@
+{
+  "packages": [
+    "s800",
+    "c100",
+    "good-student-80k",
+    "good-student-200k",
+    "good-student-500k",
+    "gs80-c100",
+    "c200",
+    "v3-teacher",
+    "ref-large"
+  ]
+}

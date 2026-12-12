@@ -1,0 +1,9 @@
+{
+  "id": "c100",
+  "name": "c100 · 100 局自博弈",
+  "description": "603k；KataGo 预训练 → KL 自博弈 100 局 × 800 模拟",
+  "weights": "runs/katago_rl/c-100x800/weights.pt",
+  "simulations": 600,
+  "use_guard": true,
+  "use_vcf": true
+}
